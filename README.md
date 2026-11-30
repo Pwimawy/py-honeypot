@@ -86,4 +86,4 @@ Then write custom rules keyed on `event`, `tags.tag`, or repeated `auth_attempt`
 
 ## License
 
-MIT
+GNU General Public License v3.0
